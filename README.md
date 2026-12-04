@@ -11,7 +11,7 @@ Course project, *Research and Emerging Topics in Data Science: Climate Risks* (A
 ## 1. Quick start
 
 ```bash
-# Option A: pixi (recommended in the course)
+# Option A: pixi 
 pixi install
 pixi run run          # full analysis (about 20 s)
 pixi run test         # unit tests

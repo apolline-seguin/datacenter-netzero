@@ -1,0 +1,92 @@
+company,site,grid_region,ms_region,year,electricity_mwh,scope2_lb_reported_t,source,ci_model,lb_model_t,ci_reported,error_pct
+Meta,Altoona (IA),US-MROW,,2020,980000,555000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.44043018475105167,431621.58105603064,0.5663265306122449,-22.230345755670157
+Meta,Altoona (IA),US-MROW,,2021,950705,425377.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4533201459543892,430973.7293595676,0.4474332206099684,1.315710383863622
+Meta,Altoona (IA),US-MROW,,2022,1043606,474826.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4389967782769875,458139.6717905338,0.45498588547785274,-3.514198508393851
+Meta,Altoona (IA),US-MROW,,2023,1243306,532158.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.42027691760824004,522532.8133238305,0.4280185248040305,-1.808708443013074
+Meta,Altoona (IA),US-MROW,,2024,1585392,666434.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41053189299725207,650853.9789026994,0.42035912884636734,-2.337819063448232
+Meta,Clonee (Ireland),IRL,,2020,487000,159000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.29105000000000003,141741.35,0.3264887063655031,-10.854496855345907
+Meta,Clonee (Ireland),IRL,,2021,634648,187475.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.35192,223345.32416000002,0.2953999697470094,19.1333906707561
+Meta,Clonee (Ireland),IRL,,2022,668290,178367.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.33087,221117.1123,0.2669005970461925,23.96750088301087
+Meta,Clonee (Ireland),IRL,,2023,953837,302256.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.28241000000000005,269373.10717000003,0.3168843313899545,-10.879153045762525
+Meta,Clonee (Ireland),IRL,,2024,1076961,312427.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.27091000000000004,291759.50451000006,0.2901005700299268,-6.615143854404371
+Meta,DeKalb (IL),US-RFCW,,2021,4724,2122.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.44818394756268626,2117.22096828613,0.44919559695173583,-0.22521355861782055
+Meta,DeKalb (IL),US-RFCW,,2022,16934,8087.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.43402286620475433,7349.74321631131,0.4775599385850951,-9.116567128585263
+Meta,DeKalb (IL),US-RFCW,,2023,138965,63407.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41551510490798005,57742.05655353745,0.45628035836361674,-8.934255597114749
+Meta,DeKalb (IL),US-RFCW,,2024,372339,154732.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.40588049317005925,151125.1369464467,0.41556753388712975,-2.3310388630362833
+Meta,Eagle Mountain (UT),US-NWPP,,2021,229946,62962.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.31080751988016536,71468.94596636451,0.2738121124090004,13.51123847140261
+Meta,Eagle Mountain (UT),US-NWPP,,2022,504049,145985.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.3009870642399855,151712.22874310045,0.28962461982862775,3.923162477720621
+Meta,Eagle Mountain (UT),US-NWPP,,2023,787740,216510.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.28815226411279005,226989.06453220922,0.2748495696549623,4.839991008364142
+Meta,Eagle Mountain (UT),US-NWPP,,2024,1115619,321585.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.28147083387514715,314014.2102169578,0.28825701247468893,-2.354211105319659
+Meta,Forest City (NC),US-SRVC,,2020,595000,202000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.2834595040017783,168658.4048810581,0.33949579831932775,-16.505740157892035
+Meta,Forest City (NC),US-SRVC,,2021,580842,165026.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.2917554431444723,169463.8151069216,0.28411512941557254,2.6891611666777226
+Meta,Forest City (NC),US-SRVC,,2022,492786,143754.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.2825369680307235,139230.2623279881,0.2917168913077888,-3.1468603809368
+Meta,Forest City (NC),US-SRVC,,2023,507068,144050.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.27048892363262006,137156.27752854538,0.2840841859474469,-4.785645589347187
+Meta,Forest City (NC),US-SRVC,,2024,535555,144104.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.26421705594880734,141502.76539866353,0.26907413804371166,-1.8051092275970682
+Meta,Fort Worth (TX),US-ERCT,,2020,941000,399000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.35015157979582634,329492.6365878726,0.42401700318809776,-17.42039183261339
+Meta,Fort Worth (TX),US-ERCT,,2021,1014447,378198.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.36039937941339045,365606.0692477757,0.37281198524910614,-3.3294546116648616
+Meta,Fort Worth (TX),US-ERCT,,2022,959419,355696.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.34901199046076103,334848.7348758729,0.3707410422349359,-5.860978229759994
+Meta,Fort Worth (TX),US-ERCT,,2023,1029570,361674.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.33412929392073004,344009.497141966,0.35128645939567005,-4.88409530627969
+Meta,Fort Worth (TX),US-ERCT,,2024,1109004,372728.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.32638178732189105,361958.70766712644,0.3360925659420525,-2.889316695518862
+Meta,Gallatin (TN),US-SRTV,,2022,6264,2664.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4279829127758318,2680.8849656278103,0.42528735632183906,0.6338200310739506
+Meta,Gallatin (TN),US-SRTV,,2023,116520,49617.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.40973270937522005,47742.05529640064,0.4258238928939238,-3.778835285485538
+Meta,Gallatin (TN),US-SRTV,,2024,359730,147025.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.40023217491924445,143975.52028369982,0.40870930976009784,-2.0741232554328692
+Meta,Henrico (VA),US-SRVC,,2020,204000,69000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.2834595040017783,57825.73881636277,0.3382352941176471,-16.194581425561204
+Meta,Henrico (VA),US-SRVC,,2021,515270,146396.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.2917554431444723,150332.82718905224,0.2841151241096901,2.689163084409585
+Meta,Henrico (VA),US-SRVC,,2022,701003,204494.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.2825369680307235,198059.26220044124,0.29171629793310444,-3.146663373770753
+Meta,Henrico (VA),US-SRVC,,2023,805061,228705.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.27048892363262006,217760.08334860075,0.2840840631952113,-4.785604447388225
+Meta,Henrico (VA),US-SRVC,,2024,948859,255314.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.26421705594880734,250704.73149052938,0.2690747518862128,-1.805333240429674
+Meta,Huntsville (AL),US-SRTV,,2021,85286,32464.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.44194692554921416,37691.885492390276,0.3806486410430786,16.103639392527967
+Meta,Huntsville (AL),US-SRTV,,2022,368841,156885.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4279829127758318,157857.64553115057,0.42534588074536184,0.6199735673586115
+Meta,Huntsville (AL),US-SRTV,,2023,614198,261541.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.40973270937522005,251657.0106328414,0.42582522248525717,-3.779135725243299
+Meta,Huntsville (AL),US-SRTV,,2024,865803,353862.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.40023217491924445,346522.2177416066,0.4087096025308298,-2.074193402624025
+Meta,Kansas City (MO),US-SPNO,,2024,22963,12993.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.38447377462833765,8828.671286790517,0.5658232809301921,-32.0505557854959
+Meta,Los Lunas (NM),US-AZNM,,2020,571000,266000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.33568213304721206,191674.4979699581,0.4658493870402802,-27.941918056406735
+Meta,Los Lunas (NM),US-AZNM,,2021,717932,276795.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.34550645894821247,248050.14308560808,0.3855448705448427,-10.384890230817723
+Meta,Los Lunas (NM),US-AZNM,,2022,929488,347033.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.3345896353951505,310997.0510241677,0.37335931179315923,-10.384012176315316
+Meta,Los Lunas (NM),US-AZNM,,2023,1110100,392487.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.32032194217793003,355589.38801172015,0.3535600396360688,-9.400976844654686
+Meta,Los Lunas (NM),US-AZNM,,2024,1143067,385582.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.31289458873742265,357659.4788643195,0.33732230919097483,-7.241655766005806
+Meta,Lulea (Sweden),SWE,,2020,369000,7000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.03871,14283.99,0.018970189701897018,104.05699999999997
+Meta,Lulea (Sweden),SWE,,2021,306054,3917.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.04174,12774.69396,0.012798395054467513,226.13464283890733
+Meta,Lulea (Sweden),SWE,,2022,267471,2782.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.041030000000000004,10974.335130000001,0.01040112759887988,294.47646046010067
+Meta,Lulea (Sweden),SWE,,2023,351931,4009.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.03842,13521.189020000002,0.01139143752610597,237.27086605138444
+Meta,Lulea (Sweden),SWE,,2024,468809,5298.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.03491,16366.122189999998,0.011300977583621474,208.9113286145715
+Meta,Mesa (AZ),US-AZNM,,2024,24657,8317.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.31289458873742265,7715.04187449863,0.3373078638926066,-7.23768336541265
+Meta,New Albany (OH),US-RFCW,,2020,270000,157000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4354400319269074,117568.808620265,0.5814814814814815,-25.115408522124206
+Meta,New Albany (OH),US-RFCW,,2021,511414,229785.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.44818394756268626,229207.54535882364,0.44931308098722367,-0.25130214817170593
+Meta,New Albany (OH),US-RFCW,,2022,702694,335561.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.43402286620475433,304985.26394488366,0.4775350294722881,-9.11182648016794
+Meta,New Albany (OH),US-RFCW,,2023,793063,361857.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41551510490798005,329529.6556436374,0.4562777484260393,-8.93373469529748
+Meta,New Albany (OH),US-RFCW,,2024,521217,216600.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.40588049317005925,211551.81300861877,0.4155658775519601,-2.330649580508415
+Meta,Odense (Denmark),DNK,,2020,343000,57000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.18894,64806.42,0.1661807580174927,13.695473684210512
+Meta,Odense (Denmark),DNK,,2021,500863,51171.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.22297,111677.42311,0.10216566206727189,118.2435815403256
+Meta,Odense (Denmark),DNK,,2022,517718,49198.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.20364,105428.09352,0.09502856767583898,114.29345404284726
+Meta,Odense (Denmark),DNK,,2023,518005,56451.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.15196,78716.03980000001,0.10897771257034199,39.44135586614943
+Meta,Odense (Denmark),DNK,,2024,569374,56596.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.13177,75026.41198,0.09940039411704785,32.564866739698914
+Meta,Prineville (OR),US-NWPP,,2020,686000,200000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.30196984322115367,207151.3124497114,0.2915451895043732,3.5756562248556945
+Meta,Prineville (OR),US-NWPP,,2021,898409,245996.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.31080751988016536,279232.2731280195,0.27381292930057466,13.51089982276925
+Meta,Prineville (OR),US-NWPP,,2022,982177,284462.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.3009870642399855,295622.57179403625,0.2896239679813313,3.9233963742209
+Meta,Prineville (OR),US-NWPP,,2023,1375321,378007.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.28815226411279005,396301.8600318665,0.27485001683243404,4.839820435035991
+Meta,Prineville (OR),US-NWPP,,2024,1728291,498192.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.28147083387514715,486463.508948912,0.2882570122739747,-2.3542110373285907
+Meta,Sarpy (NE),US-MROW,,2020,519000,294000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.44043018475105167,228583.26588579582,0.5664739884393064,-22.250589834763325
+Meta,Sarpy (NE),US-MROW,,2021,736810,329674.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4533201459543892,334010.8167406535,0.44743420963341973,1.3154864322492799
+Meta,Sarpy (NE),US-MROW,,2022,1007635,458460.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4389967782769875,442348.51867913234,0.45498618051179246,-3.5142610742197045
+Meta,Sarpy (NE),US-MROW,,2023,1148091,491404.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.42027691760824004,482516.1466137619,0.428018336525589,-1.8086652502295686
+Meta,Sarpy (NE),US-MROW,,2024,1258239,528913.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41053189299725207,516547.23851296946,0.4203597249807072,-2.3379575633479477
+Meta,Stanton Springs (GA),US-SRSO,,2021,215279,84402.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4139131065697715,89106.79966923383,0.39205867734428346,5.574275099208359
+Meta,Stanton Springs (GA),US-SRSO,,2022,636266,258773.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.4008348666883017,255037.59728829897,0.4067056859866785,-1.4435055866342417
+Meta,Stanton Springs (GA),US-SRSO,,2023,968565,394369.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.38374232016659,371679.38033215323,0.40716833666300145,-5.753398382694064
+Meta,Stanton Springs (GA),US-SRSO,,2024,1184380,453803.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.3748444288058589,443958.24458908313,0.3831565882571472,-2.1693896714911287
+Meta,Leased data centers (location not disclosed),USA,,2020,795000,223000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41173000000000004,327325.35000000003,0.28050314465408804,46.78266816143499
+Meta,Leased data centers (location not disclosed),USA,,2021,964650,272848.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.42378,408799.377,0.2828466283107863,49.82678157802145
+Meta,Leased data centers (location not disclosed),USA,,2022,1105834,323060.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41039,453823.21525999997,0.2921414968250208,40.476448727790505
+Meta,Leased data centers (location not disclosed),USA,,2023,2187020,678861.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.39288999999999996,859258.2877999999,0.3104045687739481,26.573523563733946
+Meta,Leased data centers (location not disclosed),USA,,2024,3069504,933858.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.38377999999999995,1178014.2451199999,0.3042374272846688,26.14490052234921
+Meta,Other data center facilities,USA,,2020,206000,62000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41173000000000004,84816.38,0.30097087378640774,36.800612903225804
+Meta,Other data center facilities,USA,,2021,249843,93354.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.42378,105878.46654,0.373650652609839,13.416100584870483
+Meta,Other data center facilities,USA,,2022,256939,91364.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41039,105445.19621,0.3555863453971565,15.412193216146397
+Meta,Other data center facilities,USA,,2023,327073,118767.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.39288999999999996,128503.71096999999,0.363120771203982,8.198161922082715
+Meta,Other data center facilities,USA,,2024,102016,34253.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.38377999999999995,39151.70047999999,0.33576105708908405,14.301522435990988
+Meta,Offices (total),USA,,2020,204000,68000.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41173000000000004,83992.92000000001,0.3333333333333333,23.519000000000023
+Meta,Offices (total),USA,,2021,303717,92230.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.42378,128709.19026,0.30367085148345335,39.55241272904695
+Meta,Offices (total),USA,,2022,340657,100160.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.41039,139802.22623,0.2940200847186466,39.578899990015984
+Meta,Offices (total),USA,,2023,349878,105220.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.39288999999999996,137463.56741999998,0.30073339849890535,30.643953069758577
+Meta,Offices (total),USA,,2024,361853,104734.0,https://sustainability.atmeta.com/asset/2025-environmental-data-index,0.38377999999999995,138871.94434,0.28943797619475314,32.594901693814805

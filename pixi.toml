@@ -1,0 +1,22 @@
+[workspace]
+authors = ["apolline-seguin <apolline.seguin@student-cs.fr>"]
+channels = ["conda-forge"]
+name = "datacenter-netzero"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+run = "python main.py"
+test = "python -m pytest -q"
+notebook = "jupyter notebook"
+
+[dependencies]
+python = ">=3.15.2,<3.16"
+pandas = ">=3.1.2,<4"
+numpy = ">=2.5.5,<3"
+matplotlib = ">=3.11.2,<4"
+scipy = ">=1.18.1,<2"
+scikit-learn = ">=1.9.1,<2"
+jupyter = ">=1.1.1,<2"
+ipykernel = ">=7.4.0,<8"
+pytest = ">=9.2.0,<10"

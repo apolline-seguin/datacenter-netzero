@@ -1,0 +1,74 @@
+{
+  "validation": {
+    "n_site_years": 91,
+    "r2_site_level": 0.9313555402390205,
+    "median_abs_error_pct": 8.93373469529748,
+    "portfolio_error_pct_by_year": {
+      "2020": -9.9,
+      "2021": 10.3,
+      "2022": 4.4,
+      "2023": 1.7,
+      "2024": 2.8
+    }
+  },
+  "base_year_states": {
+    "Google": {
+      "company": "Google",
+      "E0": 43600000.0,
+      "LB0": 14196972.787195921,
+      "MB0": 2784000.0,
+      "S1_0": 116000.0,
+      "S3_0": 11600000.0,
+      "k0": 0.1960981430147458,
+      "recent_growth": 0.3753943217665616,
+      "eps3": 0.4,
+      "calibration": 1.0,
+      "flags": [
+        "Scope 1 and market-based Scope 2 derived from total - Scope 3 (fill exact values)"
+      ]
+    },
+    "Microsoft": {
+      "company": "Microsoft",
+      "E0": 37026353.0,
+      "LB0": 12030556.0,
+      "MB0": 2707428.0,
+      "S1_0": 170887.0,
+      "S3_0": 18243000.0,
+      "k0": 0.22504595797567462,
+      "recent_growth": 0.2681887299267385,
+      "eps3": 0.3070081085319034,
+      "calibration": 1.0016602932592102,
+      "flags": []
+    },
+    "Meta": {
+      "company": "Meta",
+      "E0": 22108360.8,
+      "LB0": 7160817.6,
+      "MB0": 1629.6,
+      "S1_0": 50136.6494618747,
+      "S3_0": 8768480.950496461,
+      "k0": 0.00022757177895440318,
+      "recent_growth": 0.250533235597876,
+      "eps3": 0.4988305566721442,
+      "calibration": 0.9730579822215865,
+      "flags": [
+        "2024 data rolled forward to 2025 at +20%/yr"
+      ]
+    },
+    "Amazon": {
+      "company": "Amazon",
+      "E0": 67568224.3454646,
+      "LB0": 21820000.0,
+      "MB0": 3740000.0,
+      "S1_0": 15410000.0,
+      "S3_0": 61740000.0,
+      "k0": 0.17140238313473877,
+      "recent_growth": 0.25,
+      "eps3": 0.4,
+      "calibration": 1.0,
+      "flags": [
+        "no electricity history: recent growth set to 25%"
+      ]
+    }
+  }
+}

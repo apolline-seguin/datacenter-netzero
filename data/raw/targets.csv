@@ -1,0 +1,9 @@
+company,target_name,metric,base_year,target_year,reduction_vs_base,base_value_t,status,source,note
+Google,Net zero across operations and value chain,total_mb_t,2019,2030,0.50,8010000,derived,https://sustainability.google/operating-sustainably/net-zero-carbon/,"Cut 50% of combined Scope 1, 2 (market-based) and 3 vs 2019. Base DERIVED: 2025 total (~14.5 Mt) / 1.81 (total is +81% vs 2019, ESG Dive). TODO: replace with the exact 2019 value from the report"
+Google,24/7 carbon-free energy on every grid,cfe_hourly_pct,2019,2030,,100,reported,https://sustainability.google/operating-sustainably/net-zero-carbon/,Target value is 100% hourly CFE
+Microsoft,Carbon negative - Scope 1+2 near zero,scope12_mb_t,2020,2030,0.95,574219,reported,https://www.microsoft.com/en-us/corporate-responsibility/sustainability/report,"Base = FY2020 Scope 1 + Scope 2 market-based. 'Near zero' modelled as -95%"
+Microsoft,Carbon negative - Scope 3 halved,scope3_t,2020,2030,0.50,12487000,reported,https://www.microsoft.com/en-us/corporate-responsibility/sustainability/report,Reduce Scope 3 by more than half vs FY2020
+Meta,SBTi interim - Scope 1+2,scope12_mb_t,2021,2031,0.42,57660,reported,https://sustainability.atmeta.com/,-42% Scope 1+2 (market-based) by 2031 vs 2021
+Meta,SBTi interim - Scope 3 capped,scope3_t,2021,2031,0.0,5772583,reported,https://sustainability.atmeta.com/,Scope 3 not above 2021 level
+Meta,Net zero across value chain,total_mb_t,2021,2030,1.0,5830244,reported,https://sustainability.atmeta.com/,Net zero in 2030 (gross gap shows what removals must cover)
+Amazon,Climate Pledge net-zero carbon,total_mb_t,2025,2040,1.0,80850000,reported,https://sustainability.aboutamazon.com/,Net-zero carbon by 2040; no absolute interim target disclosed

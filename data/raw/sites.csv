@@ -1,0 +1,121 @@
+company,site,grid_region,ms_region,year,electricity_mwh,scope2_lb_reported_t,source
+Meta,"Altoona (IA)",US-MROW,,2020,980000,555000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Altoona (IA)",US-MROW,,2021,950705,425377,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Altoona (IA)",US-MROW,,2022,1043606,474826,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Altoona (IA)",US-MROW,,2023,1243306,532158,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Altoona (IA)",US-MROW,,2024,1585392,666434,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Clonee (Ireland)",IRL,,2020,487000,159000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Clonee (Ireland)",IRL,,2021,634648,187475,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Clonee (Ireland)",IRL,,2022,668290,178367,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Clonee (Ireland)",IRL,,2023,953837,302256,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Clonee (Ireland)",IRL,,2024,1076961,312427,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"DeKalb (IL)",US-RFCW,,2021,4724,2122,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"DeKalb (IL)",US-RFCW,,2022,16934,8087,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"DeKalb (IL)",US-RFCW,,2023,138965,63407,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"DeKalb (IL)",US-RFCW,,2024,372339,154732,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Eagle Mountain (UT)",US-NWPP,,2021,229946,62962,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Eagle Mountain (UT)",US-NWPP,,2022,504049,145985,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Eagle Mountain (UT)",US-NWPP,,2023,787740,216510,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Eagle Mountain (UT)",US-NWPP,,2024,1115619,321585,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Forest City (NC)",US-SRVC,,2020,595000,202000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Forest City (NC)",US-SRVC,,2021,580842,165026,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Forest City (NC)",US-SRVC,,2022,492786,143754,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Forest City (NC)",US-SRVC,,2023,507068,144050,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Forest City (NC)",US-SRVC,,2024,535555,144104,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Fort Worth (TX)",US-ERCT,,2020,941000,399000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Fort Worth (TX)",US-ERCT,,2021,1014447,378198,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Fort Worth (TX)",US-ERCT,,2022,959419,355696,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Fort Worth (TX)",US-ERCT,,2023,1029570,361674,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Fort Worth (TX)",US-ERCT,,2024,1109004,372728,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Gallatin (TN)",US-SRTV,,2022,6264,2664,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Gallatin (TN)",US-SRTV,,2023,116520,49617,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Gallatin (TN)",US-SRTV,,2024,359730,147025,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Henrico (VA)",US-SRVC,,2020,204000,69000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Henrico (VA)",US-SRVC,,2021,515270,146396,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Henrico (VA)",US-SRVC,,2022,701003,204494,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Henrico (VA)",US-SRVC,,2023,805061,228705,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Henrico (VA)",US-SRVC,,2024,948859,255314,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Huntsville (AL)",US-SRTV,,2021,85286,32464,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Huntsville (AL)",US-SRTV,,2022,368841,156885,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Huntsville (AL)",US-SRTV,,2023,614198,261541,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Huntsville (AL)",US-SRTV,,2024,865803,353862,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Kansas City (MO)",US-SPNO,,2024,22963,12993,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Los Lunas (NM)",US-AZNM,,2020,571000,266000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Los Lunas (NM)",US-AZNM,,2021,717932,276795,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Los Lunas (NM)",US-AZNM,,2022,929488,347033,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Los Lunas (NM)",US-AZNM,,2023,1110100,392487,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Los Lunas (NM)",US-AZNM,,2024,1143067,385582,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Lulea (Sweden)",SWE,,2020,369000,7000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Lulea (Sweden)",SWE,,2021,306054,3917,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Lulea (Sweden)",SWE,,2022,267471,2782,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Lulea (Sweden)",SWE,,2023,351931,4009,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Lulea (Sweden)",SWE,,2024,468809,5298,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Mesa (AZ)",US-AZNM,,2024,24657,8317,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"New Albany (OH)",US-RFCW,,2020,270000,157000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"New Albany (OH)",US-RFCW,,2021,511414,229785,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"New Albany (OH)",US-RFCW,,2022,702694,335561,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"New Albany (OH)",US-RFCW,,2023,793063,361857,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"New Albany (OH)",US-RFCW,,2024,521217,216600,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Odense (Denmark)",DNK,,2020,343000,57000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Odense (Denmark)",DNK,,2021,500863,51171,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Odense (Denmark)",DNK,,2022,517718,49198,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Odense (Denmark)",DNK,,2023,518005,56451,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Odense (Denmark)",DNK,,2024,569374,56596,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Prineville (OR)",US-NWPP,,2020,686000,200000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Prineville (OR)",US-NWPP,,2021,898409,245996,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Prineville (OR)",US-NWPP,,2022,982177,284462,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Prineville (OR)",US-NWPP,,2023,1375321,378007,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Prineville (OR)",US-NWPP,,2024,1728291,498192,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Sarpy (NE)",US-MROW,,2020,519000,294000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Sarpy (NE)",US-MROW,,2021,736810,329674,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Sarpy (NE)",US-MROW,,2022,1007635,458460,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Sarpy (NE)",US-MROW,,2023,1148091,491404,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Sarpy (NE)",US-MROW,,2024,1258239,528913,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Stanton Springs (GA)",US-SRSO,,2021,215279,84402,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Stanton Springs (GA)",US-SRSO,,2022,636266,258773,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Stanton Springs (GA)",US-SRSO,,2023,968565,394369,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Stanton Springs (GA)",US-SRSO,,2024,1184380,453803,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Leased data centers (location not disclosed)",USA,,2020,795000,223000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Leased data centers (location not disclosed)",USA,,2021,964650,272848,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Leased data centers (location not disclosed)",USA,,2022,1105834,323060,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Leased data centers (location not disclosed)",USA,,2023,2187020,678861,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Leased data centers (location not disclosed)",USA,,2024,3069504,933858,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Other data center facilities",USA,,2020,206000,62000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Other data center facilities",USA,,2021,249843,93354,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Other data center facilities",USA,,2022,256939,91364,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Other data center facilities",USA,,2023,327073,118767,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Other data center facilities",USA,,2024,102016,34253,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Offices (total)",USA,,2020,204000,68000,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Offices (total)",USA,,2021,303717,92230,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Offices (total)",USA,,2022,340657,100160,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Offices (total)",USA,,2023,349878,105220,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Meta,"Offices (total)",USA,,2024,361853,104734,https://sustainability.atmeta.com/asset/2025-environmental-data-index
+Microsoft,"Auckland",NZL,Asia,2025,19465,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Busan",KOR,Asia,2025,196701,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Jakarta",IDN,Asia,2025,22172,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Kuala Lumpur",MYS,Asia,2025,19971,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Melbourne",AUS,Asia,2025,12821,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Singapore",SGP,Asia,2025,338845,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Sydney",AUS,Asia,2025,7704,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Taipei",TWN,Asia,2025,81671,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Copenhagen",DNK,EMEA,2025,29964,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Dublin",IRL,EMEA,2025,1308581,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Gavle-Sandviken",SWE,EMEA,2025,704549,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Hollands Kroon",NLD,EMEA,2025,1291170,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Madrid",ESP,EMEA,2025,22588,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Malmo",SWE,EMEA,2025,41681,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Milan",ITA,EMEA,2025,46989,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Vienna",AUT,EMEA,2025,13849,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Warsaw",POL,EMEA,2025,82613,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Ashburn (VA)",US-SRVC,North America,2025,828925,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Atlanta (GA)",US-SRSO,North America,2025,11718,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Boydton (VA)",US-SRVC,North America,2025,3113847,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Cheyenne (WY)",US-RMPA,North America,2025,1091460,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Chicago (IL)",US-RFCW,North America,2025,369328,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Des Moines (IA)",US-MROW,North America,2025,2152335,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"East Wenatchee (WA)",US-NWPP,North America,2025,299727,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Manassas (VA)",US-SRVC,North America,2025,39968,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Phoenix (AZ)",US-AZNM,North America,2025,954206,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Queretaro",MEX,Latin America,2025,6362,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"Quincy (WA)",US-NWPP,North America,2025,1381569,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft,"San Antonio (TX)",US-ERCT,North America,2025,1440710,,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf

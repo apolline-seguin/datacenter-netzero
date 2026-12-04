@@ -1,0 +1,44 @@
+company,site_or_region,grid_region,weight,note
+Google,The Dalles (OR),US-NWPP,1.0,ASSUMPTION: Google does not publish site electricity; weights = relative size guess. Test with the sensitivity run.
+Google,Council Bluffs (IA),US-MROW,1.0,ASSUMPTION
+Google,Mayes County (OK),US-SPSO,1.0,ASSUMPTION
+Google,Lenoir (NC),US-SRVC,0.6,ASSUMPTION
+Google,Berkeley County (SC),US-SRVC,0.8,ASSUMPTION
+Google,Douglas County (GA),US-SRSO,0.8,ASSUMPTION
+Google,Jackson County (AL),US-SRTV,0.6,ASSUMPTION
+Google,Clarksville (TN),US-SRTV,0.6,ASSUMPTION
+Google,Henderson (NV),US-AZNM,0.8,ASSUMPTION
+Google,Storey County (NV),US-NWPP,0.5,ASSUMPTION
+Google,Midlothian (TX),US-ERCT,0.6,ASSUMPTION
+Google,New Albany (OH),US-RFCW,0.8,ASSUMPTION
+Google,Papillion (NE),US-MROW,0.8,ASSUMPTION
+Google,Loudoun County (VA),US-SRVC,0.8,ASSUMPTION
+Google,Mesa (AZ),US-AZNM,0.5,ASSUMPTION
+Google,St. Ghislain (Belgium),BEL,0.8,ASSUMPTION
+Google,Hamina (Finland),FIN,0.6,ASSUMPTION
+Google,Eemshaven and Middenmeer (Netherlands),NLD,0.8,ASSUMPTION
+Google,Dublin (Ireland),IRL,0.4,ASSUMPTION
+Google,Fredericia (Denmark),DNK,0.4,ASSUMPTION
+Google,Changhua (Taiwan),TWN,0.5,ASSUMPTION
+Google,Singapore,SGP,0.5,ASSUMPTION
+Google,Inzai (Japan),JPN,0.3,ASSUMPTION
+Google,Quilicura (Chile),CHL,0.3,ASSUMPTION
+Amazon,us-east-1 N. Virginia,US-SRVC,0.30,ASSUMPTION: Amazon does not publish electricity by site. Weights approximate AWS region size plus US fulfillment network.
+Amazon,us-east-2 Ohio,US-RFCW,0.10,ASSUMPTION
+Amazon,us-west-2 Oregon,US-NWPP,0.10,ASSUMPTION
+Amazon,us-west-1 N. California,US-CAMX,0.03,ASSUMPTION
+Amazon,US fulfillment and other operations,USA,0.17,ASSUMPTION
+Amazon,eu-west-1 Ireland,IRL,0.05,ASSUMPTION
+Amazon,eu-central-1 Frankfurt,DEU,0.04,ASSUMPTION
+Amazon,eu-west-2 London,GBR,0.02,ASSUMPTION
+Amazon,eu-west-3 Paris,FRA,0.01,ASSUMPTION
+Amazon,eu-north-1 Stockholm,SWE,0.02,ASSUMPTION
+Amazon,eu-south-2 Spain,ESP,0.02,ASSUMPTION
+Amazon,ap-northeast-1 Tokyo,JPN,0.04,ASSUMPTION
+Amazon,ap-northeast-2 Seoul,KOR,0.01,ASSUMPTION
+Amazon,ap-southeast-1 Singapore,SGP,0.02,ASSUMPTION
+Amazon,ap-southeast-2 Sydney,AUS,0.02,ASSUMPTION
+Amazon,ap-south-1 Mumbai,IND,0.03,ASSUMPTION
+Amazon,ap-southeast-3 Jakarta,IDN,0.01,ASSUMPTION
+Amazon,sa-east-1 Sao Paulo,BRA,0.01,ASSUMPTION
+Amazon,ca-central-1 Montreal,CAN,0.02,ASSUMPTION

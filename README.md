@@ -11,13 +11,13 @@ Course project, *Research and Emerging Topics in Data Science: Climate Risks* (A
 ## 1. Quick start
 
 ```bash
-# Option A - pixi (recommended in the course)
+# Option A: pixi (recommended in the course)
 pixi install
 pixi run run          # full analysis (about 20 s)
 pixi run test         # unit tests
 pixi run notebook     # opens Jupyter for the notebook and the lab
 
-# Option B - plain pip
+# Option B: plain pip
 pip install -r requirements.txt
 python main.py                 # downloads grid data the first time
 python main.py --n-sims 300    # faster Monte Carlo for quick checks

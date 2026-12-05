@@ -2,7 +2,7 @@
 
 **Research question.** Can Google, Microsoft, Meta and Amazon reach their net-zero targets while their data-centre electricity use is rising? And what does it depend on: **location**, **grid mix**, or **clean power contracts**?
 
-Course project, *Research and Emerging Topics in Data Science: Climate Risks* (AIDAMS, Fall 2026). Team role: **Sustainability Consultant**.
+Course project, *Research and Emerging Topics*. Team role: **Sustainability Consultant**.
 
 **Team:** Apolline Seguin, Juliette Guilloux-Pinard, Alix Bauret, Maya Finkelshtein
 
@@ -15,7 +15,7 @@ Course project, *Research and Emerging Topics in Data Science: Climate Risks* (A
 pixi install
 pixi run run          # full analysis (about 20 s)
 pixi run test         # unit tests
-pixi run notebook     # opens Jupyter for the notebook and the lab
+pixi run notebook    
 
 # Option B: plain pip
 pip install -r requirements.txt
